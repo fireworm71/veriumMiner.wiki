@@ -33,4 +33,5 @@ To explain what this does is setup a 3-way on cpu's 5,6,7 followed by a 1-way on
 This gives at 1.9GHz a hash rate of ~522H/m using Stratum.  YMMV....
 
 Finally swing some VRM fireworms way for his code...
-(Tweekzilla: VRM: VDVszmAUZRWthfXXkKsR19m6ucFfzy4MC9)
+
+(Tweekzilla)
