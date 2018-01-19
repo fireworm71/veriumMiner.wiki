@@ -25,3 +25,7 @@ cd veriumMiner
 scl enable devtoolset-7 bash
 
 ./build.sh
+
+
+### BONUS (untried yet)
+you can install a recent kernel from http://elrepo.org/tiki/tiki-index.php in order to benefit from HugePages support
