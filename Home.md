@@ -1,3 +1,3 @@
 Welcome to the veriumMiner wiki!
 
-[[CentOS6-optimized-build]]
+[[CentOS6-7-optimized-build]]
